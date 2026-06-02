@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light Mode Styles */
+html:not(.dark) {
+  --color-bg: #fef3c7;
+  --color-bg-alt: #fef3c7;
+  --color-text: #78350f;
+  --color-text-secondary: #92400e;
+  --color-border: #b45309;
+  --color-card-bg: #ffffff;
+}
+
+/* Dark Mode Styles */
+html.dark {
+  --color-bg: #0f172a;
+  --color-bg-alt: #1e293b;
+  --color-text: #fef3c7;
+  --color-text-secondary: #fcd34d;
+  --color-border: #b45309;
+  --color-card-bg: #1e293b;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  0%, 49% {
+    border-right-color: currentColor;
+  }
+  50%, 100% {
+    border-right-color: transparent;
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.hero-title {
+  display: inline-block;
+  overflow: hidden;
+  border-right: 3px solid;
+  white-space: nowrap;
+  animation: typewriter 4s steps(60, end) forwards, blink 0.7s infinite;
+}
+
+/* Smooth transitions for theme changes */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
