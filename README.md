@@ -1,59 +1,22 @@
-# Portfolio Website
+# Kebrom Engida — Developer Portfolio
 
-A simple responsive portfolio website built with HTML, CSS, JavaScript, and Tailwind CSS.
+A personal portfolio website and project index.
 
-## Project Structure
+## Focus
 
-```
-kebron/
-├── index.html          # Main HTML file
-├── css/
-│   └── styles.css      # Tailwind CSS input file
-├── js/
-│   └── script.js       # JavaScript file
-├── dist/               # Build output directory
-├── package.json        # NPM dependencies and scripts
-├── tailwind.config.js  # Tailwind configuration
-├── postcss.config.js   # PostCSS configuration
-└── .gitignore          # Git ignore file
-```
+My current technical interests include backend development, Python-based data processing, SQL and relational databases, API integration, and Ethereum / Web3 data.
 
-## Setup Instructions
+## Selected work
 
-1. **Install Dependencies**
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Settlement Reconciliation Pipeline](https://github.com/kebrome/settlement-reconciliation) | Compares expected and settled transaction records and reports discrepancies. | Python, SQL, SQLite |
+| [API Health Monitor](https://github.com/kebrome/-api-health-monitor) | Checks HTTP endpoints and records response health and latency. | Python, HTTP, SQLite |
+| [Ethereum Wallet Transaction Tracker](https://github.com/kebrome/ethereum-wallet-tracker) | Retrieves and summarizes recent public Ethereum wallet transactions. | Python, Ethereum, Blockscout API, SQLite |
+| [Orkivo](https://github.com/kebrome/Orkivo) | A planning workspace for personal goals and small teams. | Next.js, TypeScript, Prisma, PostgreSQL |
 
-   ```bash
-   npm install
-   ```
+## Connect
 
-2. **Development Mode (Watch for changes)**
-
-   ```bash
-   npm run watch
-   ```
-
-3. **Build Production CSS**
-   ```bash
-   npm run build
-   ```
-
-## Features
-
-- Responsive design with Tailwind CSS
-- Clean, modern navigation
-- Hero section
-- About section
-- Projects showcase
-- Contact section
-- Easy to customize
-
-## Customization
-
-- Edit `index.html` to add your content
-- Modify `css/styles.css` for custom Tailwind styles
-- Add functionality in `js/script.js`
-- Update `tailwind.config.js` to customize Tailwind theme
-
-## Browser Support
-
-Works on all modern browsers (Chrome, Firefox, Safari, Edge)
+- GitHub: [github.com/kebrome](https://github.com/kebrome)
+- LinkedIn: [linkedin.com/in/kebrom_engida](https://www.linkedin.com/in/kebrom_engida/)
+- Email: [kebronengida12@gmail.com](mailto:kebronengida12@gmail.com)
